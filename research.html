@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Исследования — Имя Фамилия</title>
+  <meta name="description" content="Социологические, электоральные и рыночные исследования. Что умею и что проводил." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="brand"><a href="index.html">Имя Фамилия</a></div>
+      <nav class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="creative.html">Творчество</a>
+        <a href="education.html">Просвещение</a>
+        <a href="marketing.html">Маркетинг</a>
+        <a href="research.html" class="active">Исследования</a>
+        <a href="index.html#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="hero" style="border-top:none;">
+      <span class="eyebrow">🔬 Исследования</span>
+      <h1>Данные, которые ведут к решениям</h1>
+      <p class="lead">Социология, электоральная и рыночная аналитика — что умею и какие исследования проводил. <em>(Замени на своё.)</em></p>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что умею</h2>
+      <p class="sub">Методы и типы исследований.</p>
+      <div class="grid">
+        <div class="card"><h3>Количественные</h3><p>Опросы, анкетирование, репрезентативные выборки, статистика.</p></div>
+        <div class="card"><h3>Качественные</h3><p>Фокус-группы, глубинные интервью, контент-анализ.</p></div>
+        <div class="card"><h3>Электоральная аналитика</h3><p>Прогноз явки и результата, сегментация избирателей.</p></div>
+        <div class="card"><h3>Рыночные исследования</h3><p>Аудитория, конкуренты, спрос, тестирование продукта.</p></div>
+        <div class="card"><h3>Data-аналитика</h3><p>Обработка данных, визуализация, дашборды.</p></div>
+        <div class="card"><h3>Мониторинг</h3><p>Медиа- и соцмониторинг, отслеживание настроений.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что делал</h2>
+      <p class="sub">Проведённые исследования. Замени на свои — с методом и результатом.</p>
+      <div class="cases">
+        <div class="case">
+          <span class="tag">Исследование · год</span>
+          <h3>Тема / заказчик</h3>
+          <p>Метод, выборка, что выяснили, как использовали.</p>
+          <div class="metrics">
+            <div class="metric"><div class="num">—</div><div class="lbl">объём выборки</div></div>
+            <div class="metric"><div class="num">—</div><div class="lbl">точность прогноза</div></div>
+          </div>
+        </div>
+        <div class="case">
+          <span class="tag">Исследование · год</span>
+          <h3>Тема / заказчик</h3>
+          <p>Метод, выборка, ключевой вывод.</p>
+          <div class="metrics">
+            <div class="metric"><div class="num">—</div><div class="lbl">объём выборки</div></div>
+            <div class="metric"><div class="num">—</div><div class="lbl">результат</div></div>
+          </div>
+        </div>
+      </div>
+      <a class="back" href="index.html">← Ко всем разделам</a>
+    </section>
+  </div>
+
+  <footer><div class="wrap">© <span id="year"></span> Имя Фамилия.</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

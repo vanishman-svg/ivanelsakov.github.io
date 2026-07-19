@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Просветительская деятельность — Имя Фамилия</title>
+  <meta name="description" content="Лекции, статьи, выступления и образовательные материалы." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="brand"><a href="index.html">Имя Фамилия</a></div>
+      <nav class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="creative.html">Творчество</a>
+        <a href="education.html" class="active">Просвещение</a>
+        <a href="marketing.html">Маркетинг</a>
+        <a href="research.html">Исследования</a>
+        <a href="index.html#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="hero" style="border-top:none;">
+      <span class="eyebrow">📚 Просветительская деятельность</span>
+      <h1>Делюсь знаниями и опытом</h1>
+      <p class="lead">Лекции, статьи, выступления и материалы, которыми объясняю сложное простым языком. <em>(Замени на своё.)</em></p>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что умею</h2>
+      <p class="sub">Форматы просветительской работы.</p>
+      <div class="grid">
+        <div class="card"><h3>Лекции и вебинары</h3><p>Публичные выступления, онлайн- и офлайн-форматы.</p></div>
+        <div class="card"><h3>Статьи и разборы</h3><p>Объяснительная журналистика, гайды, лонгриды.</p></div>
+        <div class="card"><h3>Образовательные курсы</h3><p>Программы, воркшопы, менторство.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что делал</h2>
+      <p class="sub">Выступления и материалы. Замени на свои — со ссылками.</p>
+      <div class="cases">
+        <div class="case">
+          <span class="tag">Лекция · год</span>
+          <h3>Тема лекции / площадка</h3>
+          <p>Где выступал, о чём, для какой аудитории.</p>
+          <div class="metrics"><div class="metric"><div class="num">—</div><div class="lbl">слушателей/просмотров</div></div></div>
+        </div>
+        <div class="case">
+          <span class="tag">Публикация · год</span>
+          <h3>Название статьи / издание</h3>
+          <p>О чём материал и где вышел.</p>
+          <div class="metrics"><div class="metric"><div class="num">—</div><div class="lbl">охват</div></div></div>
+        </div>
+      </div>
+      <a class="back" href="index.html">← Ко всем разделам</a>
+    </section>
+  </div>
+
+  <footer><div class="wrap">© <span id="year"></span> Имя Фамилия.</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

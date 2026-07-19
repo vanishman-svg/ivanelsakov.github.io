@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Маркетинг — Имя Фамилия</title>
+  <meta name="description" content="Маркетинг: бренд, digital, кампании. Что умею и какие задачи решал." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="brand"><a href="index.html">Имя Фамилия</a></div>
+      <nav class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="creative.html">Творчество</a>
+        <a href="education.html">Просвещение</a>
+        <a href="marketing.html" class="active">Маркетинг</a>
+        <a href="research.html">Исследования</a>
+        <a href="index.html#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="hero" style="border-top:none;">
+      <span class="eyebrow">📈 Маркетинг</span>
+      <h1>Бренд, digital и кампании</h1>
+      <p class="lead">Что умею в маркетинге и какие задачи решал — от стратегии до запуска и аналитики. <em>(Замени на своё.)</em></p>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что умею</h2>
+      <p class="sub">Направления маркетинговой работы.</p>
+      <div class="grid">
+        <div class="card"><h3>Стратегия и бренд</h3><p>Позиционирование, месседжи, айдентика, tone of voice.</p></div>
+        <div class="card"><h3>Digital и перформанс</h3><p>Таргет, контекст, воронки, аналитика и оптимизация.</p></div>
+        <div class="card"><h3>Контент и SMM</h3><p>Контент-стратегия, ведение соцсетей, работа с аудиторией.</p></div>
+        <div class="card"><h3>Запуски и кампании</h3><p>Планирование и проведение рекламных кампаний под цель.</p></div>
+        <div class="card"><h3>Аналитика</h3><p>Метрики, отчётность, A/B-тесты, атрибуция.</p></div>
+        <div class="card"><h3>PR и коммуникации</h3><p>Работа со СМИ, инфоповоды, репутация.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что делал</h2>
+      <p class="sub">Проекты и результаты. Замени на свои — с цифрами.</p>
+      <div class="cases">
+        <div class="case">
+          <span class="tag">Кампания · год</span>
+          <h3>Название проекта / клиент</h3>
+          <p>Задача, что сделал, какой канал.</p>
+          <div class="metrics">
+            <div class="metric"><div class="num">—</div><div class="lbl">рост показателя</div></div>
+            <div class="metric"><div class="num">—</div><div class="lbl">ROI / охват</div></div>
+          </div>
+        </div>
+        <div class="case">
+          <span class="tag">Проект · год</span>
+          <h3>Название проекта / клиент</h3>
+          <p>Задача, что сделал, результат.</p>
+          <div class="metrics">
+            <div class="metric"><div class="num">—</div><div class="lbl">рост показателя</div></div>
+            <div class="metric"><div class="num">—</div><div class="lbl">конверсия</div></div>
+          </div>
+        </div>
+      </div>
+      <a class="back" href="index.html">← Ко всем разделам</a>
+    </section>
+  </div>
+
+  <footer><div class="wrap">© <span id="year"></span> Имя Фамилия.</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Творчество — Имя Фамилия</title>
+  <meta name="description" content="Творческие проекты: авторские работы, тексты, визуальные проекты." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="brand"><a href="index.html">Имя Фамилия</a></div>
+      <nav class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="creative.html" class="active">Творчество</a>
+        <a href="education.html">Просвещение</a>
+        <a href="marketing.html">Маркетинг</a>
+        <a href="research.html">Исследования</a>
+        <a href="index.html#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="hero" style="border-top:none;">
+      <span class="eyebrow">🎨 Творчество</span>
+      <h1>Авторские проекты и высказывания</h1>
+      <p class="lead">Здесь я собираю то, что делаю как автор: тексты, визуал, личные проекты. <em>(Замени на своё.)</em></p>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что умею</h2>
+      <p class="sub">Форматы и навыки, в которых работаю.</p>
+      <div class="grid">
+        <div class="card"><h3>Тексты и эссе</h3><p>Публицистика, авторские колонки, малая проза.</p></div>
+        <div class="card"><h3>Визуальные проекты</h3><p>Фото, дизайн, оформление идей в образы.</p></div>
+        <div class="card"><h3>Мультимедиа</h3><p>Видео, подкасты, аудиоформаты.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h2>Что делал</h2>
+      <p class="sub">Проекты и работы. Замени на свои — со ссылками и результатом.</p>
+      <div class="cases">
+        <div class="case">
+          <span class="tag">Проект · год</span>
+          <h3>Название творческого проекта</h3>
+          <p>Короткое описание: что это было, твоя роль, чем интересно.</p>
+          <div class="metrics"><div class="metric"><div class="num">—</div><div class="lbl">результат/охват</div></div></div>
+        </div>
+        <div class="case">
+          <span class="tag">Публикация · год</span>
+          <h3>Название работы</h3>
+          <p>Короткое описание. Можно добавить ссылку на материал.</p>
+          <div class="metrics"><div class="metric"><div class="num">—</div><div class="lbl">результат/охват</div></div></div>
+        </div>
+      </div>
+      <a class="back" href="index.html">← Ко всем разделам</a>
+    </section>
+  </div>
+
+  <footer><div class="wrap">© <span id="year"></span> Имя Фамилия.</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
